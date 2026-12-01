@@ -64,9 +64,6 @@
 
 ---
 
-### 📊 GitHub Activity
-
----
 
 ### 📊 GitHub Activity
 
